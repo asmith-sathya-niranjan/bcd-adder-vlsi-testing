@@ -1,0 +1,80 @@
+STIL 1.0; 
+
+//***************************************************************************//
+//                             STIL SIGNALS FILE                             //
+//Cadence(R) Modus(TM) DFT Software Solution, Version 20.12-s002_1, built Feb//
+//***************************************************************************//
+//                                                                           //
+//  FILE CREATED..............November 03, 2026 at 11:14:18                  //
+//                                                                           //
+//  PROJECT NAME..............bcd_adder_modus                                //
+//                                                                           //
+//  TESTMODE..................FULLSCAN                                       //
+//                                                                           //
+//  INEXPERIMENT..............FULL                                           //
+//                                                                           //
+//  TDR.......................dummy.tdr                                      //
+//                                                                           //
+//  TEST PERIOD...............80.000   TEST TIME UNITS...........ns          //
+//  TEST PULSE WIDTH..........8.000                                          //
+//  TEST STROBE OFFSET........72.000   TEST STROBE TYPE..........edge        //
+//  TEST BIDI OFFSET..........0.000                                          //
+//  TEST PI OFFSET............0.000    X VALUE...................Z           //
+//                                                                           //
+//                                     SCAN OVERLAP..............yes         //
+//  SCAN PERIOD...............80.000   SCAN TIME UNITS...........ns          //
+//  SCAN PULSE WIDTH..........8.000                                          //
+//  SCAN STROBE OFFSET........0.000    SCAN STROBE TYPE..........edge        //
+//  SCAN BIDI OFFSET..........0.000                                          //
+//  SCAN PI OFFSET............0.000    X VALUE...................Z           //
+//                                                                           //
+//                                                                           //
+//   Individually set PIs                                                    //
+//  Active TESTMODEs TM = 1 ..FULLSCAN                                       //
+//                                                                           //
+//***************************************************************************//
+
+//***************************************************************************//
+//                              DEFINE SIGNALS                               //
+//***************************************************************************//
+
+  Signals { 
+    "A[0]" In;      // pinName = A[0]; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "A[1]" In;      // pinName = A[1]; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "A[2]" In;      // pinName = A[2]; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "A[3]" In;      // pinName = A[3]; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "B[0]" In;      // pinName = B[0]; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "B[1]" In;      // pinName = B[1]; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "B[2]" In;      // pinName = B[2]; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "B[3]" In;      // pinName = B[3]; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "Cin" In;      // pinName = Cin; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "Cout" Out;      // pinName = Cout; 
+    "Sum[0]" Out;      // pinName = Sum[0]; 
+    "Sum[1]" Out;      // pinName = Sum[1]; 
+    "Sum[2]" Out;      // pinName = Sum[2]; 
+    "Sum[3]" Out;      // pinName = Sum[3]; 
+  } 
+
+//***************************************************************************//
+//                           DEFINE SIGNAL GROUPS                            //
+//***************************************************************************//
+
+  SignalGroups { 
+
+    "ALLPIs" = '"A[0]"+"A[1]"+"A[2]"+"A[3]"+"B[0]"+"B[1]"+"B[2]"+"B[3]"+"Cin"'; 
+
+    "ALLPOs" = '"Cout"+"Sum[0]"+"Sum[1]"+"Sum[2]"+"Sum[3]"'; 
+
+  } 
+
+//***************************************************************************//
+//                               DEFINE MACROS                               //
+//***************************************************************************//
+
+  MacroDefs { 
+
+    "TEST" { WaveformTable "test_cycle"; 
+      Vector { 
+        "ALLPOs" = %; 
+        "ALLPIs" = %; } } 
+} 

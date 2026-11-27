@@ -1,0 +1,93 @@
+Starting Command: report_faults 
+
+INFO (TDA-005): Command Line Invocation: 
+            report_faults -faultstatus untested,aborted,redundant -testmode FULLSCAN -experiment FULL -faulttype static -workdir . -logfile faults_hard_FULL.log -experimentonly yes  [end TDA_005]
+
+INFO (TDA-014): Cadence(R) Modus(TM) DFT Software Solution, Version 20.12-s002_1, built Feb 26 2021 (linux26_64) [end TDA_014]
+
+INFO (TDA-015): Log File: faults_hard_FULL.log [end TDA_015]
+
+INFO (TDA-007): Job Information:
+            Date Started: Tuesday Nov 03 11:12:47 2026  IST
+            Host machine is vlsi37.blr.amrita.edu, x86_64 running Linux 4.18.0-425.3.1.el8.x86_64.
+            This job is process number 11198.
+[end TDA_007]
+
+INFO (TDA-009): Options/Values information.
+            (options marked with '*' have program generated values,
+             options marked with '+' were specified to default.)
+
+            -WORKDIR /home/train/54_vtt/bcd_adder_modus
+            -TESTMODE FULLSCAN
+            -EXPERIMENT FULL
+
+            -LOGFILE faults_hard_FULL.log
+            -experimentonly yes
+            -faultstatus untested,aborted,redundant
+          + -faulttype static
+[end TDA_009]
+
+TFMlist 
+
+Logic Model(GM)   11/03/26
+                  05:25:18
+File Id     faultModel        faultStatus         experiment
+Created (GM)  11/03/26           11/03/26           11/03/26
+              05:29:00           05:29:00           05:32:09
+Modified(GM)  11/03/26           11/03/26           11/03/26
+              05:29:00           05:29:00           05:32:12
+Code Level        2020.2             2020.2             2020.2            
+Max Fault Id            56
+
+Fault Model Type:   Cell Boundary
+
+
+Global Ignored Static Fault Count                 0
+Global Ignored Dynamic Fault Count                0
+
+
+INFO (TFM-705): Testmode: FULLSCAN Experiment: FULL Fault List:   
+
+
+     Fault Status  Type    Sim Func / Cell Name           Fault pin name
+
+
+[end TFM_705]
+INFO (TFM-112): No faults were found which met the selection criteria based on faultstatus and faulttype.  [end TFM_112] 
+
+
+INFO (TFM-901): Fault Status Statistics for faults included in this fault list: 
+ Total                 :            0
+ Tested                :            0
+ Possibly Tested       :            0
+ Redundant             :            0
+ Untested (unprocessed):            0
+[end TFM_901]
+
+
+INFO (TDA-001): Maximum Memory used during the run and Cumulative Time in hours:minutes:seconds:
+
+                  Total Memory =            9,437,520  bytes
+
+                      CPU Time =    0:00:00.00
+                  Elapsed Time =    0:00:00.00                    [end TDA_001]
+
+     Date Ended:  Tuesday Nov 03 11:12:49 2026  IST
+
+
+
+
+-------------------------------------------------------------------------------
+*                      Message Summary                                        *
+-------------------------------------------------------------------------------
+ Count  Number             First Instance of Message Text
+------- ------             ------------------------------
+
+  INFO Messages...
+      1 INFO (TFM-112): No faults were found which met the selection criteria based on faultstatus and faulttype.   
+      1 INFO (TFM-705): Testmode: FULLSCAN Experiment: FULL Fault List:   
+      1 INFO (TFM-901): Fault Status Statistics for faults included in this fault list: 
+
+ For a detailed explanation of a message and a suggested user response execute 'msgHelp <message id>'.  For example: msgHelp TDA-009
+
+-------------------------------------------------------------------------------

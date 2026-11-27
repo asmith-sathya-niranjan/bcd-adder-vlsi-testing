@@ -1,0 +1,16 @@
+# Modus working data (rebuilt by modus/run_atpg.tcl)
+modus/tbdata/
+modus/testresults/
+modus/exports/
+modus/modus.log
+modus/faults_hard_FULL.log
+modus/bcd_adder.v
+
+# Simulation
+*.vvp
+*.vcd
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
