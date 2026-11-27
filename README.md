@@ -4,13 +4,13 @@ A one-digit BCD adder written as a 33-gate Verilog netlist, with automatic test 
 
 ## Core Features
 
-✅ **Gate-level BCD adder**: 4-bit ripple-carry binary adder + correction detect (K = C4 + S3·(S2 + S1)) + add-0110 stage, 33 Verilog primitives  
-✅ **Modus ATPG flow**: build_model → build_testmode (FULLSCAN) → verify_test_structures → build_faultmodel → create_logic_tests  
-✅ **Six ATPG experiments**: unlimited, 1 / 2 / 3 / 5 pattern limits, and a 70 % coverage target  
-✅ **Hard-fault report**: untested, aborted and redundant faults of the full run  
-✅ **Exported vectors**: FULL pattern set in Verilog (mainsim + data) and STIL  
-✅ **Self-checking testbench**: all 200 valid BCD inputs + replay of the 4 Modus patterns  
-✅ **Coverage parser**: rebuilds the results tables from `modus.log` and checks every pattern against a gate-level model
+ **Gate-level BCD adder**: 4-bit ripple-carry binary adder + correction detect (K = C4 + S3·(S2 + S1)) + add-0110 stage, 33 Verilog primitives  
+**Modus ATPG flow**: build_model → build_testmode (FULLSCAN) → verify_test_structures → build_faultmodel → create_logic_tests  
+**Six ATPG experiments**: unlimited, 1 / 2 / 3 / 5 pattern limits, and a 70 % coverage target  
+**Hard-fault report**: untested, aborted and redundant faults of the full run  
+**Exported vectors**: FULL pattern set in Verilog (mainsim + data) and STIL  
+**Self-checking testbench**: all 200 valid BCD inputs + replay of the 4 Modus patterns  
+**Coverage parser**: rebuilds the results tables from `modus.log` and checks every pattern against a gate-level model
 
 ## Circuit
 
